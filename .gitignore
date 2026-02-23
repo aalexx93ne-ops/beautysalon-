@@ -1,0 +1,37 @@
+# Виртуальное окружение
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Базы данных
+db.sqlite3
+db.sqlite3-journal
+*.sql
+!migrations/*.sql
+*.dump
+postgres_data/
+
+# Переменные окружения
+.env
+.env.local
+
+# Django
+*.log
+local_settings.py
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ОС
+.DS_Store
+Thumbs.db
+
+# Qwen memory
+QWEN.md
